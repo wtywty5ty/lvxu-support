@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-Hans">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>旅序 · 隐私政策</title><meta name="description" content="旅序（英文名 TripVellum）由吴天宇（个人开发者）提供，帮助你在当前 iPhone 整理出行。无需注册旅序账户，基础功能无需 AI API Key。自动扫描是由你自行配置的可选功能。"><style>
+<title>旅序 · 隐私政策</title><meta name="description" content="旅序（TripVellum）由个人开发者吴天宇提供。无需注册旅序账户，也无需配置 AI，你就可以离线整理行程、清单和账本。自动扫描和文件备份均由你选择开启。"><style>
 :root{color-scheme:light;--ink:#253b35;--muted:#586c62;--paper:#faf8f1;--teal:#245d50}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 system-ui,-apple-system,sans-serif}
 header,main,footer{max-width:780px;margin:auto;padding:28px 24px}header{display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #dcded2}
@@ -13,5 +13,70 @@ a{color:var(--teal);text-underline-offset:4px;overflow-wrap:anywhere}a:focus-vis
 footer{border-top:1px solid #dcded2;padding-bottom:42px}@media(max-width:480px){header{align-items:flex-start;flex-direction:column;gap:12px}header,main,footer{padding-left:20px;padding-right:20px}}
 </style></head>
 <body><header><a class="brand" href="support.html">旅序</a><nav aria-label="导航"><a href="support.html">帮助与支持</a><a href="index.html">隐私政策</a><a href="en.html" lang="en">English</a></nav></header>
-<main><h1>隐私政策</h1><p class="updated">更新日期：2026 年 10 月 29 日</p><p class="summary">旅序（英文名 TripVellum）由吴天宇（个人开发者）提供，帮助你在当前 iPhone 整理出行。无需注册旅序账户，基础功能无需 AI API Key。自动扫描是由你自行配置的可选功能。</p><section><h2>保存在本机的内容</h2><p>行程、清单、时间轴、账本和来源资料保存在当前 iPhone。旅序不提供行程云同步。系统整机备份是否包含这些资料，取决于你的 iPhone 备份设置。</p></section><section><h2>可选自动扫描与 DeepSeek</h2><p>配置 API Key 时，会向 DeepSeek 发送密钥和不含个人资料的验证样例。首次发送行程资料前会单独征求你的同意。图片与 PDF 在本机提取文字；所选文字、PDF 页码、来源日期（如有），以及当前时间、设备时区、语言和地区、行程起止日期与默认币种，会直接发送给 DeepSeek，用于整理结构化行程。原始图片、PDF 和现有时间轴不会发送。资料超过字符上限时只发送开头部分，并提示本次未处理全部内容。文字可能包含姓名、联系方式、预订号等个人信息，发送前不会自动脱敏；请只选择你有权且愿意交给服务商处理的资料。DeepSeek 的处理、保留和计费适用其独立政策与条款；旅序无法代为删除其服务端资料。</p></section><section><h2>AI 服务的数据使用与处理地点</h2><p>DeepSeek 的公开隐私政策说明相关个人信息在中国处理和存储；从其他国家或地区使用自动扫描时，选定资料的文字仍交由该服务商处理。DeepSeek 可能按其政策保留收到的文字与生成结果、分析服务使用情况，并将内容用于模型训练和改进。调用关联你的 DeepSeek 账户；账户标识及调用记录可用于身份验证、计费、安全和使用分析。DeepSeek 还会接收你的 IP 地址，并可能据此判断粗略地区用于安全检查；旅序不请求设备精确定位。具体处理和保留期限受其政策及适用条款约束，旅序无法控制或代为删除其服务端资料。请先阅读下方服务商政策，并只选择有权且愿意交给服务商处理的资料。</p></section><section><h2>系统年龄信息与自动扫描</h2><p>在支持的系统上，旅序会向 Apple 查询是否适用年龄相关要求，需要时通过系统界面获取年龄范围。旅序只在本机内存中使用据此形成的可用性状态，不持久化原始范围，不将年龄检查结果写入行程、来源资料、日志、诊断报告或发给 DeepSeek；年龄检查不会要求你向旅序提供精确生日或证件。本版本暂不向系统已识别的未成年人开放自动扫描；需要的检查未能完成时会暂停 AI 请求，并提供重试。本地功能与现有已购权益不因此被删除或清除，购买相关的系统授权由 Apple 处理。年龄相关能力受系统版本及 Apple 提供的信息影响。</p></section><section><h2>密钥与网络安全</h2><p>API Key 仅存于当前 iPhone 的本机钥匙串，不参与同步。AI 请求只连接固定的 DeepSeek HTTPS 服务；旅序不托管或转发请求，不将密钥、输入正文或完整模型响应写入日志。</p></section><section><h2>来源资料与删除</h2><p>成功新增或更新安排的来源资料在本机保留；即使本次只识别了部分文字，原始图片、PDF、TXT 和粘贴文字仍保持完整。PDF 记录本次处理的页面，OCR 中间文字不另存或建立索引。删除来源资料会移除所有引用，但保留安排；删除最后一个关联条目、删除行程或撤销后，会清理失去引用的资料。时间轴文字与 PDF 分享不包含来源资料。</p></section><section><h2>权限与分析</h2><p>仅在选择图像来源时使用你授权的照片或相机，在选择文件时读取所选文件。取消或拒绝权限后仍可使用手动功能。旅序不使用第三方行为分析 SDK，也不进行广告跟踪；系统诊断由你的 iPhone 设置控制。</p></section><section><h2>独立的汇率服务</h2><p>账本按需连接 Frankfurter（api.frankfurter.dev）获取参考汇率，请求参数包含币种和所需日期，不发送账目标题、参与人、付款凭证或 AI 密钥。网络连接本身会向接收方提供 IP 地址等通信信息；Frankfurter 公布的隐私说明称其不收集或记录个人数据、IP 地址或请求 URL，仅查看聚合流量统计。服务不可用时仍可本地记账，稍后补充汇率。</p></section><section><h2>App Store 购买</h2><p>完整版本由 Apple 处理付款，旅序通过 Apple 提供的已验证交易记录判断购买权益，不接收你的银行卡资料，也不建立旅序账户或购买后台。恢复购买仅恢复权益，不上传、恢复或同步本机行程。退款请求由 Apple 处理。</p></section><section><h2>你的选择</h2><p>你可以不配置 AI、随时移除 API Key、在设置撤回识别授权，或删除本地来源资料与行程。撤回授权会影响之后的扫描，无法撤回已经发送给 DeepSeek 的内容；有关其持有资料的权利请求应依据服务商提供的渠道提出。</p></section><section><h2>第三方服务说明</h2><div class="links"><a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html">DeepSeek 隐私政策</a><a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html">DeepSeek 开放平台服务条款</a><a href="https://frankfurter.dev/">Frankfurter 服务与隐私说明</a></div></section><section><h2>访问本网页</h2><p>本隐私政策与支持网页由 GitHub Pages 托管。访问网页时，GitHub 会出于安全目的记录访问者的 IP 地址。本网站没有嵌入行为统计脚本或广告。网页托管方的这项处理与 App 内保存在本机的行程资料相互独立。</p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection">GitHub Pages 数据处理说明</a></section><section><h2>联系与隐私请求</h2><p>如需使用帮助，或对本政策和个人信息处理有疑问，请联系：<a href="mailto:lvxuapp@163.com">lvxuapp@163.com</a></p></section></main>
+<main><h1>隐私政策</h1>
+<p class="updated">更新于 2026 年 12 月 14 日</p>
+<p class="summary">旅序（TripVellum）由个人开发者吴天宇提供。无需注册旅序账户，也无需配置 AI，你就可以离线整理行程、清单和账本。自动扫描和文件备份均由你选择开启。</p>
+<nav aria-label="本页导航"><a href="#ai">自动扫描</a><a href="#backup">备份与恢复</a><a href="#choices">撤回授权与删除</a></nav>
+<section id="local">
+<h2>保存在本机的内容</h2>
+<p>行程、清单、时间轴、账本和来源资料默认保存在当前 iPhone。旅序没有用于存放行程的开发者服务器。iPhone 系统整机备份是否包含这些资料，取决于设备的备份设置。</p>
+<p>1.0.1 版的自动扫描仅支持 DeepSeek。1.1.0 版新增了其他 AI 服务和下文所述的文件备份与恢复功能。</p>
+</section>
+<section id="ai">
+<h2>选择 AI 服务和验证密钥</h2>
+<p>在 1.1.0 版中，你可以选择 DeepSeek、OpenAI、Anthropic 的 Claude、Google 的 Gemini、阿里云国际站的 Qwen，或自行填写兼容 OpenAI 接口的 HTTPS 服务地址。自定义地址的运营方会收到密钥和你授权发送的内容。请在验证前确认地址、运营方及其数据政策。</p>
+<p>你需要提供所选服务的 API Key。旅序按服务将密钥保存在当前 iPhone 的本机钥匙串中，密钥不随设备同步。验证时，设备会把密钥和一段不含你行程资料的固定测试样例直接发给所选服务。验证和扫描均可能产生服务商费用。</p>
+<p>设备通过 HTTPS 直接请求所选服务，并使用对应密钥进行身份验证。旅序开发者不接收或中转这些请求。旅序不会将密钥、请求正文或完整的模型回复写入日志。</p>
+</section>
+<section id="scan">
+<h2>自动扫描会发送哪些资料</h2>
+<p>首次向某个接收方发送行程资料前，旅序会单独征求你的同意。更换服务商或自定义服务地址后，需要重新同意。仅切换同一接收方的模型时，已有授权继续有效。</p>
+<p>图片和 PDF 在本机提取文字。扫描时，旅序会将所选文字、适用的 PDF 页码、来源日期（如有）、当前时间、设备时区、语言与地区、行程起止日期和默认币种发送给所选服务，用于整理行程安排。一次扫描可能发起多次请求，例如在修正格式时附上本次扫描中模型先前的回复。</p>
+<p>原始图片、PDF 文件和已有时间轴不会发送给 AI。超过字数上限时只发送开头部分，应用会提示本次未处理全部内容。</p>
+<p><strong>文字不会自动脱敏。</strong>其中可能包含姓名、联系方式或预订号。请只选择你有权且愿意分享、服务条款也允许提交的资料。若资料含有不宜提交的内容，请改用手动录入。</p>
+</section>
+<section id="service">
+<h2>服务商如何使用数据</h2>
+<p>请求会向接收方提供 IP 地址等网络信息。服务商可能将调用与你的账户关联，使用账户标识和调用记录进行验证、计费、安全检查和使用分析。资料可能在你所在国家或地区以外处理。输入与回复的保留期限、是否用于训练或改进模型，取决于服务商、所用方案、账户设置和适用条款。</p>
+<p>DeepSeek 的隐私政策说明，其在中国处理和存储相关个人信息，可能根据 IP 地址推断大致位置用于安全检查，也可能保留输入和回复并将内容用于模型训练与改进。具体以适用于你账户的开放平台条款和数据设置为准。旅序不请求设备精确定位。</p>
+<p>如果你的 Gemini API 调用适用 Google 的非付费服务条款，请勿提交个人、敏感或机密信息。使用前请核对你的方案及所在地区适用的条款。</p>
+</section>
+<section id="age">
+<h2>系统年龄信息与 AI 功能</h2>
+<p>在支持的系统上，旅序会向 Apple 查询是否适用年龄相关要求，需要时通过系统界面获取年龄范围。旅序只在本机内存中使用据此判断的功能可用状态，不保存原始年龄范围，也不会将检查结果写入行程、来源资料、日志或诊断报告，或发送给 AI 服务商。你无需向旅序提供精确生日或身份证件。</p>
+<p>系统识别为未成年人的用户暂时无法验证密钥或使用自动扫描。必要的检查未能完成时，旅序会暂停 AI 请求，你可以重试。本地功能与已购权益仍保留。购买相关的系统授权由 Apple 处理。</p>
+</section>
+<section id="backup">
+<h2>可选的文件备份与恢复</h2>
+<p>从 1.1.0 版起，所有用户都可以通过“文件”选择本机、iCloud 云盘（iCloud Drive）或其他可用文件服务中的文件夹。授权后，旅序在本机保存用于再次访问该文件夹的书签、文件夹名称和最近备份时间。</p>
+<p>你可以手动备份。开启每日自动备份时，旅序会立即尝试备份，之后会在应用启动或返回前台时尝试。当天已有成功备份时会跳过自动备份。每次备份生成独立的 <code>.tripvellum</code> 文件，旅序不会自动在设备间同步行程。</p>
+<p><strong>备份包含原始附件。</strong>文件还包括行程及归档、模板、清单、时间轴、账本、参与人和来源资料缩略图。备份不包含 API Key 或购买权益。旅序会校验文件完整性，未对文件额外加密。能访问文件的人可能读取其中的资料。</p>
+<p>选择 iCloud 云盘时，Apple 会按你的 iCloud 设置处理和存储文件。选择其他文件服务时，适用该服务的存储、共享和保留规则。请检查文件夹的共享权限。</p>
+<p>使用“从备份恢复”时，旅序会校验所选文件。确认恢复后，备份中的资料会取代当前显示的资料，两份资料不会合并。原有资料仍留在本机的独立目录中。</p>
+</section>
+<section id="sources">
+<h2>来源资料与分享</h2>
+<p>成功新增或更新安排后，旅序会在本机保留来源资料。即使只识别了部分内容，原始图片、PDF、TXT 文件和粘贴的文字仍完整保留。旅序会记录 PDF 本次处理的页码，不另存或索引 OCR 识别过程中产生的文字。</p>
+<p>删除来源资料会移除相关引用并保留行程安排。删除最后一个关联条目、删除行程或撤销更新后，旅序会清理当前资料库中失去引用的来源资料。分享时间轴文字或 PDF 时不附带来源资料。</p>
+</section>
+<section id="permissions">
+<h2>权限与分析</h2>
+<p>只有在你选择照片或相机时，旅序才会使用相应权限。导入或恢复时，旅序读取你选定的文件。备份使用你授权的文件夹。取消操作或拒绝权限后仍可手动录入。旅序不使用第三方行为分析 SDK，也不进行广告跟踪。系统诊断由你的 iPhone 设置控制。</p>
+</section>
+<section><h2>独立的汇率服务</h2><p>账本按需连接 Frankfurter（api.frankfurter.dev）获取参考汇率，请求参数包含币种和所需日期，不发送账目标题、参与人、付款凭证或 AI 密钥。网络连接本身会向接收方提供 IP 地址等通信信息。Frankfurter 公布的隐私说明称其不收集或记录个人数据、IP 地址或请求 URL，仅查看聚合流量统计。服务不可用时仍可本地记账，稍后补充汇率。</p></section>
+<section><h2>App Store 购买</h2><p>完整版本由 Apple 处理付款，旅序通过 Apple 提供的已验证交易记录判断购买权益，不接收你的银行卡资料，也不建立旅序账户或购买后台。恢复购买仅恢复权益，不上传、恢复或同步本机行程。退款请求由 Apple 处理。</p></section>
+<section id="choices">
+<h2>撤回授权与删除资料</h2>
+<p>在“设置”中选择“撤回识别授权”可停止后续扫描，直到你再次同意。在 1.1.0 版中，选择“AI 服务”中的“移除所有 API Key”会清除本机保存的各服务密钥、当前配置和识别授权。已发送的内容无法撤回。要访问或删除服务商持有的数据，请直接联系该服务商，旅序无法代为删除。</p>
+<p>你可以删除本机行程和来源资料。选择“取消文件夹授权”会关闭自动备份，并清除旅序保存的文件夹访问信息和最近备份时间。删除本机资料、撤回识别授权或取消文件夹授权均不会删除已生成的备份。请在“文件”或相应存储服务中另行管理和删除备份及共享副本。</p>
+</section>
+<section><h2>第三方服务说明</h2><div class="links"><a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html">DeepSeek 隐私政策</a><a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html">DeepSeek 开放平台服务协议</a><a href="https://openai.com/enterprise-privacy/">OpenAI API 平台隐私说明</a>
+<a href="https://privacy.claude.com/en/collections/10663361-commercial-customers">Anthropic Claude API 数据与隐私说明</a>
+<a href="https://aistudio.google.com/docs/terms">Google Gemini API 附加服务条款</a>
+<a href="https://www.alibabacloud.com/help/en/model-studio/privacy-notice">阿里云 Model Studio（Qwen）隐私说明</a>
+<a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-account/">Apple 账户与 iCloud 隐私说明</a>
+<a href="https://frankfurter.dev/">Frankfurter 服务与隐私说明</a></div></section>
+<section><h2>访问本网页</h2><p>本隐私政策与支持网页由 GitHub Pages 托管。访问网页时，GitHub 会出于安全目的记录访问者的 IP 地址。本网站没有嵌入行为统计脚本或广告。网页托管方的这项处理与 App 内保存在本机的行程资料相互独立。</p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages 数据处理说明</a></section>
+<section><h2>联系与隐私请求</h2><p>如需帮助或提出隐私请求，请发邮件至 <a href="mailto:lvxuapp@163.com">lvxuapp@163.com</a></p></section>
+</main>
 <footer>© 2026 吴天宇 · 旅序</footer></body></html>
